@@ -8,7 +8,7 @@ This is the official repository for the paper:
 >
 > <sup>*</sup>Equal contribution. <sup>†</sup>Project lead. <sup>‡</sup>Corresponding authors.
 >
-> ### [Paper](https://arxiv.org/abs/2611.33835) | [HF Paper](https://huggingface.co/papers/2611.33835) | [Model](https://huggingface.co/AIGeeksGroup/3DCoCav3)
+> ### [Paper](https://arxiv.org/abs/2611.33835) | [HF Paper](https://huggingface.co/papers/2611.33835) | [Model](https://huggingface.co/AIGeeksGroup/3DCoCav3)  | [City3D-9.6K](https://huggingface.co/datasets/AIGeeksGroup/City3D-9.6K)
 
 
 <p><strong>Scene-graph-enhanced contrastive pretraining and multimodal decoding for urban 3D understanding.</strong></p>
